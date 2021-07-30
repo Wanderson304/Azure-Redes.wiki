@@ -3,3 +3,5 @@
 [Doc de Troubleshooting de redes Azure]() <br>
 
 **Outros**
+
+[Monitor and troubleshoot your end-to-end Azure network infrastructure by using network monitoring tools](https://docs.microsoft.com/en-us/learn/modules/troubleshoot-azure-network-infrastructure/) <br>
