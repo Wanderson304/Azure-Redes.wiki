@@ -1,6 +1,6 @@
 **Troubleshooting**
 
-[Doc de Troubleshooting de redes Azure]() <br>
+[Doc de Troubleshooting de redes Azure](https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-troubleshoot-peering-issues) <br>
 
 **Outros**
 
