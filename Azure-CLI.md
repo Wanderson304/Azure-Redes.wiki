@@ -5,3 +5,5 @@
 
 **Outros**
 
+[Login no Azure usando Azure CLI](https://docs.microsoft.com/pt-br/azure/vpn-gateway/vpn-gateway-howto-site-to-site-resource-manager-cli) 
+
