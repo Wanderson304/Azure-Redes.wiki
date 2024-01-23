@@ -10,6 +10,7 @@
 [LABS II // AZ-700](https://www.youtube.com/watch?v=YQ-nnWsj1pw&list=PLGmrb_nBLueJEziMpK21niH--3pZbmuKD) <br>
 [AZ-700 - Guia de Estudos](https://www.youtube.com/watch?v=N7Uhhx_adJg&list=PLwaI1319xLd2iUSj_6W9I-tCRPURvbChI) <br>
 [[AULÃO] REVISÃO COMPLETA PARA CERTIFICAÇÃO AZ-700](https://www.youtube.com/watch?v=s0MnkbAVIKQ) <br>
+[AZ-700 : Guia de Estudos](https://www.youtube.com/watch?v=kidjcZO2aZg&list=PLwaI1319xLd2iUSj_6W9I-tCRPURvbChI) <br>
 
 [Leitura oficial](https://docs.microsoft.com/en-us/learn/certifications/exams/az-700) <br>
 
