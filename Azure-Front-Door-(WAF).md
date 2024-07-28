@@ -7,6 +7,7 @@
 [MNA 02/15/2019 - Azure Front Door](https://www.youtube.com/watch?v=0FZMQ_Ju8Mg) <br>
 [Azure Front Door](https://www.youtube.com/watch?v=G6Mmep6dVFw) <br>
 [Azure Front Door - II](https://www.udemy.com/course/azureinfraestrutura/learn/lecture/44815049#overview) <br>
+[Azure CDN (Content Delivery Network)](https://www.youtube.com/watch?v=hMG7AXCfgS4) <br>
 
 [Introdução à Entrega Segura de Aplicativos com a segurança de rede do Azure](https://learn.microsoft.com/pt-br/training/paths/secure-application-delivery/) <br>
 [Introdução aos serviços de entrega de aplicativos](https://learn.microsoft.com/pt-br/training/paths/intro-to-azure-application-delivery-services/) <br>
