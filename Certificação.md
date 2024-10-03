@@ -23,8 +23,10 @@ Seguir para [certificação](https://github.com/Wanderson304/Azure-Geral/wiki/3.
 [...]() <br>
 [...]() <br>
 
+[Detalhes do Exame](https://learn.microsoft.com/en-us/certifications/exams/az-720) <br>
+
 [Leitura oficial](https://www.youtube.com/watch?v=ath4zCgkZMI) <br>
 
-[Detalhes do Exame](https://learn.microsoft.com/en-us/certifications/exams/az-720) <br>
+Seguir para [certificação](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
 **Outros**
